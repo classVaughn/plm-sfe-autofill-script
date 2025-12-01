@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 280px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    h2 {
+      margin-top: 0;
+      color: #333;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background-color 0.2s;
+    }
+    #fillPage1 {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #fillPage1:hover {
+      background-color: #45a049;
+    }
+    #fillPage2 {
+      background-color: #2196F3;
+      color: white;
+    }
+    #fillPage2:hover {
+      background-color: #1976D2;
+    }
+    #fillPage3 {
+      background-color: #FF9800;
+      color: white;
+    }
+    #fillPage3:hover {
+      background-color: #F57C00;
+    }
+    #fillAll {
+      background-color: #9C27B0;
+      color: white;
+    }
+    #fillAll:hover {
+      background-color: #7B1FA2;
+    }
+    #status {
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      display: none;
+    }
+    .success {
+      background-color: #dff0d8;
+      color: #3c763d;
+    }
+    .error {
+      background-color: #f2dede;
+      color: #a94442;
+    }
+  </style>
+</head>
+<body>
+  <h2>Survey Auto-Filler</h2>
+  <button id="fillPage1">Fill Page 1</button>
+  <button id="fillPage2">Fill Page 2</button>
+  <button id="fillPage3">Fill Page 3</button>
+  <button id="fillAll">Fill All Pages</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

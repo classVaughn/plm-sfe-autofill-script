@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Survey Auto-Clicker",
+  "version": "1.0",
+  "description": "Automatically fills survey forms for testing purposes",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
